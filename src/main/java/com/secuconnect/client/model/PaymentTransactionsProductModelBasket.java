@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * Transaction Basket Items
+ * Basket items or sub-baskets
  */
 public class PaymentTransactionsProductModelBasket extends PaymentTransactionsProductModelSubBasket {
   @SerializedName("sub_basket")
@@ -27,7 +27,7 @@ public class PaymentTransactionsProductModelBasket extends PaymentTransactionsPr
   }
 
    /**
-   * Products
+   * Sub-basket for one merchant of a marketplace. Holds regular line-items including coupons, shipping fees, or stakeholder payments.
    * @return subBasket
   **/
   public List<PaymentTransactionsProductModelSubBasket> getSubBasket() {

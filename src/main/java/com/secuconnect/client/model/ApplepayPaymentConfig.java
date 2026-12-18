@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * ApplepayPaymentConfig
+ * Parameters for Apple Pay™  We will provide you with the required values during the onboarding process. You can also manage this on your website without calling this endpoint.
  */
 public class ApplepayPaymentConfig {
   @SerializedName("label")
@@ -24,7 +24,7 @@ public class ApplepayPaymentConfig {
   }
 
    /**
-   * Get label
+   * Merchant name from contract e. g. \&quot;Musterfirma GmbH\&quot;
    * @return label
   **/
   public String getLabel() {
@@ -49,7 +49,7 @@ public class ApplepayPaymentConfig {
   }
 
    /**
-   * Get supportedNetworks
+   * Supported card networks:  - &#x60;\&quot;masterCard\&quot;&#x60; - &#x60;\&quot;visa\&quot;&#x60; - &#x60;\&quot;maestro\&quot;&#x60; - &#x60;\&quot;vPay\&quot;&#x60;
    * @return supportedNetworks
   **/
   public List<String> getSupportedNetworks() {
@@ -74,7 +74,7 @@ public class ApplepayPaymentConfig {
   }
 
    /**
-   * Get merchantCapabilities
+   * Supported capabilities:  - &#x60;\&quot;supports3DS\&quot;&#x60;  If you cannot process the 3DS flow, you must not pass on &#x60;\&quot;supports3DS\&quot;&#x60; to Apple Pay™.
    * @return merchantCapabilities
   **/
   public List<String> getMerchantCapabilities() {

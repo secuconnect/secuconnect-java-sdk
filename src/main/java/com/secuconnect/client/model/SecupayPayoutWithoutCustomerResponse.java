@@ -2,8 +2,10 @@ package com.secuconnect.client.model;
 
 import com.google.gson.annotations.SerializedName;
 import com.secuconnect.client.model.PaymentInformation;
+import com.secuconnect.client.model.SecupayPayoutDocuments;
 import com.secuconnect.client.model.SecupayPayoutListItem;
 import com.secuconnect.client.model.SecupayPayoutWithoutCustomerDTO;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
@@ -16,6 +18,12 @@ public class SecupayPayoutWithoutCustomerResponse extends SecupayPayoutWithoutCu
 
   @SerializedName("transfer_account")
   protected PaymentInformation transferAccount = null;
+
+  @SerializedName("documents")
+  protected List<SecupayPayoutDocuments> documents = null;
+
+  @SerializedName("id")
+  protected String id = null;
 
    /**
    * ID of created transaction
@@ -42,6 +50,48 @@ public class SecupayPayoutWithoutCustomerResponse extends SecupayPayoutWithoutCu
     this.transferAccount = transferAccount;
   }
 
+  public SecupayPayoutWithoutCustomerResponse documents(List<SecupayPayoutDocuments> documents) {
+    this.documents = documents;
+    return this;
+  }
+
+  public SecupayPayoutWithoutCustomerResponse addDocumentsItem(SecupayPayoutDocuments documentsItem) {
+    if (this.documents == null) {
+      this.documents = new ArrayList<SecupayPayoutDocuments>();
+    }
+    this.documents.add(documentsItem);
+    return this;
+  }
+
+   /**
+   * Get documents
+   * @return documents
+  **/
+  public List<SecupayPayoutDocuments> getDocuments() {
+    return documents;
+  }
+
+  public void setDocuments(List<SecupayPayoutDocuments> documents) {
+    this.documents = documents;
+  }
+
+  public SecupayPayoutWithoutCustomerResponse id(String id) {
+    this.id = id;
+    return this;
+  }
+
+   /**
+   * Get id
+   * @return id
+  **/
+  public String getId() {
+    return id;
+  }
+
+  public void setId(String id) {
+    this.id = id;
+  }
+
   @Override
   public boolean equals(Object o) {
     if (this == o) {
@@ -53,12 +103,14 @@ public class SecupayPayoutWithoutCustomerResponse extends SecupayPayoutWithoutCu
     SecupayPayoutWithoutCustomerResponse secupayPayoutWithoutCustomerResponse = (SecupayPayoutWithoutCustomerResponse) o;
     return Objects.equals(this.transId, secupayPayoutWithoutCustomerResponse.transId) &&
         Objects.equals(this.transferAccount, secupayPayoutWithoutCustomerResponse.transferAccount) &&
+        Objects.equals(this.documents, secupayPayoutWithoutCustomerResponse.documents) &&
+        Objects.equals(this.id, secupayPayoutWithoutCustomerResponse.id) &&
         super.equals(o);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(transId, transferAccount, super.hashCode());
+    return Objects.hash(transId, transferAccount, documents, id, super.hashCode());
   }
 
   @Override
@@ -68,6 +120,8 @@ public class SecupayPayoutWithoutCustomerResponse extends SecupayPayoutWithoutCu
     sb.append("    ").append(toIndentedString(super.toString())).append("\n");
     sb.append("    transId: ").append(toIndentedString(transId)).append("\n");
     sb.append("    transferAccount: ").append(toIndentedString(transferAccount)).append("\n");
+    sb.append("    documents: ").append(toIndentedString(documents)).append("\n");
+    sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("}");
     return sb.toString();
   }

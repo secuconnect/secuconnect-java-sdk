@@ -19,6 +19,9 @@ public class SmartTransactionsPaymentLinks {
   @SerializedName("invoice")
   protected String invoice = null;
 
+  @SerializedName("mc_pay_by_bank")
+  protected String mcPayByBank = null;
+
   @SerializedName("paypal")
   protected String paypal = null;
 
@@ -96,6 +99,23 @@ public class SmartTransactionsPaymentLinks {
     this.invoice = invoice;
   }
 
+  public SmartTransactionsPaymentLinks mcPayByBank(String mcPayByBank) {
+    this.mcPayByBank = mcPayByBank;
+    return this;
+  }
+
+   /**
+   * URL for Pay by Bank (Mastercard)
+   * @return mcPayByBank
+  **/
+  public String getMcPayByBank() {
+    return mcPayByBank;
+  }
+
+  public void setMcPayByBank(String mcPayByBank) {
+    this.mcPayByBank = mcPayByBank;
+  }
+
   public SmartTransactionsPaymentLinks paypal(String paypal) {
     this.paypal = paypal;
     return this;
@@ -160,6 +180,7 @@ public class SmartTransactionsPaymentLinks {
         Objects.equals(this.debit, smartTransactionsPaymentLinks.debit) &&
         Objects.equals(this.creditcard, smartTransactionsPaymentLinks.creditcard) &&
         Objects.equals(this.invoice, smartTransactionsPaymentLinks.invoice) &&
+        Objects.equals(this.mcPayByBank, smartTransactionsPaymentLinks.mcPayByBank) &&
         Objects.equals(this.paypal, smartTransactionsPaymentLinks.paypal) &&
         Objects.equals(this.sofort, smartTransactionsPaymentLinks.sofort) &&
         Objects.equals(this.general, smartTransactionsPaymentLinks.general);
@@ -167,7 +188,7 @@ public class SmartTransactionsPaymentLinks {
 
   @Override
   public int hashCode() {
-    return Objects.hash(prepaid, debit, creditcard, invoice, paypal, sofort, general);
+    return Objects.hash(prepaid, debit, creditcard, invoice, mcPayByBank, paypal, sofort, general);
   }
 
   @Override
@@ -178,6 +199,7 @@ public class SmartTransactionsPaymentLinks {
     sb.append("    debit: ").append(toIndentedString(debit)).append("\n");
     sb.append("    creditcard: ").append(toIndentedString(creditcard)).append("\n");
     sb.append("    invoice: ").append(toIndentedString(invoice)).append("\n");
+    sb.append("    mcPayByBank: ").append(toIndentedString(mcPayByBank)).append("\n");
     sb.append("    paypal: ").append(toIndentedString(paypal)).append("\n");
     sb.append("    sofort: ").append(toIndentedString(sofort)).append("\n");
     sb.append("    general: ").append(toIndentedString(general)).append("\n");

@@ -914,7 +914,7 @@ public class SmartTransactionsProductModel extends BaseProductModel {
   }
 
    /**
-   * URL for external authorization (credit with card 3-D Secure, PayPal, Sofort, etc.)
+   * URL for external authorization (credit card with 3-D Secure, PayPal, Pay by Bank, etc.)
    * @return iframeUrl
   **/
   public String getIframeUrl() {

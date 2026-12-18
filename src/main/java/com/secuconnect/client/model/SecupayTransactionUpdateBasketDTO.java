@@ -48,7 +48,7 @@ public class SecupayTransactionUpdateBasketDTO {
   }
 
    /**
-   * A list of items that are being purchased.
+   * Holds either regular line-items or sub-baskets or subscription details
    * @return basket
   **/
   public List<SecupayBasketItem> getBasket() {

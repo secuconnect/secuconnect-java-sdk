@@ -102,7 +102,7 @@ public class SmartTransactionsBasketProduct {
   }
 
    /**
-   * Item type:  - &#x60;\&quot;article\&quot;&#x60; - &#x60;\&quot;coupon\&quot;&#x60; - &#x60;\&quot;sub_transaction\&quot;&#x60; - &#x60;\&quot;stakeholder_payment\&quot;&#x60; - &#x60;\&quot;shipping\&quot;&#x60; - &#x60;\&quot;subscription\&quot;&#x60;  _Note: \&quot;coupon\&quot; items have the effect of reducing the amount. They are for coupons managed by the merchant, but not for secucard._
+   * Item type:  - &#x60;\&quot;article\&quot;&#x60; - &#x60;\&quot;coupon\&quot;&#x60; (reduces the total by it&#x27;s amount; not for secucard) - &#x60;\&quot;shipping\&quot;&#x60; (adds to the total) - &#x60;\&quot;sub_transaction\&quot;&#x60; (sub-basket for one merchant of a marketplace; s. example requests for marketplace) - &#x60;\&quot;stakeholder_payment\&quot;&#x60; (neutral to the total; s. example requests for marketplace and platform) - &#x60;\&quot;subscription\&quot;&#x60; (s. [integration guide](https://developer.secuconnect.com/integration/Subscriptions.html) and example request for subscription)
    * @return itemType
   **/
   public String getItemType() {
@@ -322,7 +322,7 @@ public class SmartTransactionsBasketProduct {
   }
 
    /**
-   * Sub-baskets  Nest items für sub-baskets here. (Only one level.)
+   * Sub-basket for one merchant of a marketplace. Holds regular line-items including coupons, shipping fees, or stakeholder payments.
    * @return subBasket
   **/
   public List<SmartTransactionsSubBasketProduct> getSubBasket() {

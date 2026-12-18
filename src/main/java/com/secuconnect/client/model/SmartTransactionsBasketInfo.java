@@ -4,7 +4,7 @@ import com.google.gson.annotations.SerializedName;
 import java.util.Objects;
 
 /**
- * Basket information
+ * Basket totals
  */
 public class SmartTransactionsBasketInfo {
   @SerializedName("sum")
