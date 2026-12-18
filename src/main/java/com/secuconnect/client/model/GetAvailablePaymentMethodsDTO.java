@@ -11,7 +11,7 @@ public class GetAvailablePaymentMethodsDTO {
   protected String currency = null;
 
   @SerializedName("is_demo")
-  protected Boolean isDemo = null;
+  protected Boolean isDemo = false;
 
   @SerializedName("apiv2_products")
   protected Boolean apiv2Products = null;
@@ -39,7 +39,7 @@ public class GetAvailablePaymentMethodsDTO {
   }
 
    /**
-   * Demo mode. Such transactions are not actually processed.
+   * Demo mode. If TRUE, such transactions are not actually processed.
    * @return isDemo
   **/
   public Boolean getIsDemo() {

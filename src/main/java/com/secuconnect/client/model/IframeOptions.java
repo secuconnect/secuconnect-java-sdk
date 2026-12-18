@@ -163,7 +163,7 @@ public class IframeOptions {
   }
 
    /**
-   * Is Basket Shown
+   * Whether basket shall be shown, or just the amount
    * @return isBasketShown
   **/
   public Boolean getIsBasketShown() {
@@ -180,7 +180,7 @@ public class IframeOptions {
   }
 
    /**
-   * Get languageFormality
+   * Style of language, formal or informal
    * @return languageFormality
   **/
   public String getLanguageFormality() {

@@ -81,7 +81,7 @@ public class DocumentUploadsApi {
 
     /**
      * Upload File / multipart MIME
-     * Creates a new Docuemt Upload from the given data.
+     * Creates a new Docuemt Upload from the given data.  See this Onboarding Guide for instance: [Link](https://developer.secuconnect.com/integration/Onboarding_of_Marketplace_Merchants_or_Platform_Participants.html#OnboardingofMarketplaceMerchantsorPlatformParticipants-DocumentUploadwithMultipartMessage)
      * @param body Input data format
      * @param multipart 
      * @return DocumentUploadsProductModel
@@ -94,7 +94,7 @@ public class DocumentUploadsApi {
 
     /**
      * Upload File / multipart MIME
-     * Creates a new Docuemt Upload from the given data.
+     * Creates a new Docuemt Upload from the given data.  See this Onboarding Guide for instance: [Link](https://developer.secuconnect.com/integration/Onboarding_of_Marketplace_Merchants_or_Platform_Participants.html#OnboardingofMarketplaceMerchantsorPlatformParticipants-DocumentUploadwithMultipartMessage)
      * @param body Input data format
      * @param multipart 
      * @return ApiResponse&lt;DocumentUploadsProductModel&gt;
@@ -108,7 +108,7 @@ public class DocumentUploadsApi {
 
     /**
      * Upload File / multipart MIME (asynchronously)
-     * Creates a new Docuemt Upload from the given data.
+     * Creates a new Docuemt Upload from the given data.  See this Onboarding Guide for instance: [Link](https://developer.secuconnect.com/integration/Onboarding_of_Marketplace_Merchants_or_Platform_Participants.html#OnboardingofMarketplaceMerchantsorPlatformParticipants-DocumentUploadwithMultipartMessage)
      * @param body Input data format
      * @param multipart 
      * @param callback The callback to be executed when the API call finishes

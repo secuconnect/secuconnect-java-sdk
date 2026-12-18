@@ -19,6 +19,41 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Removed
 
 
+## [4.4.0] - 2026-12-18
+[4.4.0]:https://github.com/secuconnect/secuconnect-java-sdk/compare/4.3.0...4.4.0
+
+### Added
+- `Model.SecupayPayoutDocuments`
+
+### Changed
+- `Api.DocumentUploadsApi`
+- `Api.PaymentContainersApi`
+- `Api.PaymentCustomersApi`
+- `Api.SmartTransactionsApi`
+- `Model.ApplepayPaymentConfig`
+- `Model.GetAvailablePaymentMethodsDTO`
+- `Model.GooglepayPaymentConfig`
+- `Model.IframeOptions`
+- `Model.IframeOptionsPaymentConfig`
+- `Model.PaymentContext`
+- `Model.PaymentTransactionsProductModel`
+- `Model.PaymentTransactionsProductModelBasket`
+- `Model.PaymentTransactionsProductModelSubBasket`
+- `Model.SecupayBaseBasketItem`
+- `Model.SecupayPayoutListItem`
+- `Model.SecupayPayoutWithoutCustomerResponse`
+- `Model.SecupayTransactionProductDTO`
+- `Model.SecupayTransactionProductModel`
+- `Model.SecupayTransactionUpdateBasketDTO`
+- `Model.SmartTransactionsBasket`
+- `Model.SmartTransactionsBasketInfo`
+- `Model.SmartTransactionsBasketProduct`
+- `Model.SmartTransactionsPaymentLinks`
+- `Model.SmartTransactionsPrepareCallbackUrls`
+- `Model.SmartTransactionsProductModel`
+- `Model.SmartTransactionsSubBasketProduct`
+
+
 ## [4.4.0] - 2026-05-04
 [4.4.0]:https://github.com/secuconnect/secuconnect-java-sdk/compare/4.3.0...4.4.0
 

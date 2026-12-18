@@ -6,7 +6,7 @@ import com.secuconnect.client.model.GooglepayPaymentConfig;
 import java.util.Objects;
 
 /**
- * IframeOptionsPaymentConfig
+ * Parameters for payment integration
  */
 public class IframeOptionsPaymentConfig {
   @SerializedName("Googlepay")

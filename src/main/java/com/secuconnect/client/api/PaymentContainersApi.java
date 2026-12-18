@@ -12,7 +12,6 @@ import com.secuconnect.client.model.PaymentContainersProductModel;
 import com.secuconnect.client.model.PaymentContainersValidateSingleIban;
 import com.secuconnect.client.model.PaymentContainersValidateSingleIbanDTO;
 import com.secuconnect.client.model.ProductExceptionPayload;
-import com.secuconnect.client.model.ResultBoolean;
 import com.secuconnect.client.model.UploadMandateDTO;
 import com.secuconnect.client.model.UploadMandateProductModel;
 import okhttp3.Call;
@@ -92,11 +91,11 @@ public class PaymentContainersApi {
      * Archive Payment Container
      * Archive a Payment Container
      * @param paymentContainerId Payment Container ID (required)
-     * @return ResultBoolean
+     * @return PaymentContainersProductModel
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      */
-    public ResultBoolean archiveContainer(String paymentContainerId) throws ApiException {
-        ApiResponse<ResultBoolean> resp = archiveContainerWithHttpInfo(paymentContainerId);
+    public PaymentContainersProductModel archiveContainer(String paymentContainerId) throws ApiException {
+        ApiResponse<PaymentContainersProductModel> resp = archiveContainerWithHttpInfo(paymentContainerId);
         return resp.getData();
     }
 
@@ -104,12 +103,12 @@ public class PaymentContainersApi {
      * Archive Payment Container
      * Archive a Payment Container
      * @param paymentContainerId Payment Container ID (required)
-     * @return ApiResponse&lt;ResultBoolean&gt;
+     * @return ApiResponse&lt;PaymentContainersProductModel&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      */
-    public ApiResponse<ResultBoolean> archiveContainerWithHttpInfo(String paymentContainerId) throws ApiException {
+    public ApiResponse<PaymentContainersProductModel> archiveContainerWithHttpInfo(String paymentContainerId) throws ApiException {
         Call call = archiveContainerValidateBeforeCall(paymentContainerId);
-        Type localVarReturnType = new TypeToken<ResultBoolean>(){}.getType();
+        Type localVarReturnType = new TypeToken<PaymentContainersProductModel>(){}.getType();
         return apiClient.execute(call, localVarReturnType);
     }
 
@@ -121,9 +120,9 @@ public class PaymentContainersApi {
      * @return The request call
      * @throws ApiException If fail to process the API call, e.g. serializing the request body object
      */
-    public Call archiveContainerAsync(String paymentContainerId, final ApiCallback<ResultBoolean> callback) throws ApiException {
+    public Call archiveContainerAsync(String paymentContainerId, final ApiCallback<PaymentContainersProductModel> callback) throws ApiException {
         Call call = archiveContainerValidateBeforeCall(paymentContainerId);
-        Type localVarReturnType = new TypeToken<ResultBoolean>(){}.getType();
+        Type localVarReturnType = new TypeToken<PaymentContainersProductModel>(){}.getType();
         apiClient.executeAsync(call, localVarReturnType, callback);
         return call;
     }
@@ -461,11 +460,11 @@ public class PaymentContainersApi {
      * Delete Payment Container
      * Deletes a Payment Container.
      * @param paymentContainerId Payment Container ID (required)
-     * @return List&lt;PaymentContainersProductModel&gt;
+     * @return PaymentContainersProductModel
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      */
-    public List<PaymentContainersProductModel> paymentContainersIdDelete(String paymentContainerId) throws ApiException {
-        ApiResponse<List<PaymentContainersProductModel>> resp = paymentContainersIdDeleteWithHttpInfo(paymentContainerId);
+    public PaymentContainersProductModel paymentContainersIdDelete(String paymentContainerId) throws ApiException {
+        ApiResponse<PaymentContainersProductModel> resp = paymentContainersIdDeleteWithHttpInfo(paymentContainerId);
         return resp.getData();
     }
 
@@ -473,12 +472,12 @@ public class PaymentContainersApi {
      * Delete Payment Container
      * Deletes a Payment Container.
      * @param paymentContainerId Payment Container ID (required)
-     * @return ApiResponse&lt;List&lt;PaymentContainersProductModel&gt;&gt;
+     * @return ApiResponse&lt;PaymentContainersProductModel&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      */
-    public ApiResponse<List<PaymentContainersProductModel>> paymentContainersIdDeleteWithHttpInfo(String paymentContainerId) throws ApiException {
+    public ApiResponse<PaymentContainersProductModel> paymentContainersIdDeleteWithHttpInfo(String paymentContainerId) throws ApiException {
         Call call = paymentContainersIdDeleteValidateBeforeCall(paymentContainerId);
-        Type localVarReturnType = new TypeToken<List<PaymentContainersProductModel>>(){}.getType();
+        Type localVarReturnType = new TypeToken<PaymentContainersProductModel>(){}.getType();
         return apiClient.execute(call, localVarReturnType);
     }
 
@@ -490,9 +489,9 @@ public class PaymentContainersApi {
      * @return The request call
      * @throws ApiException If fail to process the API call, e.g. serializing the request body object
      */
-    public Call paymentContainersIdDeleteAsync(String paymentContainerId, final ApiCallback<List<PaymentContainersProductModel>> callback) throws ApiException {
+    public Call paymentContainersIdDeleteAsync(String paymentContainerId, final ApiCallback<PaymentContainersProductModel> callback) throws ApiException {
         Call call = paymentContainersIdDeleteValidateBeforeCall(paymentContainerId);
-        Type localVarReturnType = new TypeToken<List<PaymentContainersProductModel>>(){}.getType();
+        Type localVarReturnType = new TypeToken<PaymentContainersProductModel>(){}.getType();
         apiClient.executeAsync(call, localVarReturnType, callback);
         return call;
     }

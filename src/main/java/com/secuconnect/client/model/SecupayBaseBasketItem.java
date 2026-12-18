@@ -58,7 +58,7 @@ public class SecupayBaseBasketItem {
   }
 
    /**
-   * Item type:  - &#x60;\&quot;article\&quot;&#x60; - &#x60;\&quot;sub_transaction\&quot;&#x60; - &#x60;\&quot;stakeholder_payment\&quot;&#x60; - &#x60;\&quot;shipping\&quot;&#x60; - &#x60;\&quot;subscription\&quot;&#x60;
+   * Item type:  - &#x60;\&quot;article\&quot;&#x60; - &#x60;\&quot;coupon\&quot;&#x60; (reduces the total by it&#x27;s amount; not for secucard) - &#x60;\&quot;shipping\&quot;&#x60; (adds to the total) - &#x60;\&quot;sub_transaction\&quot;&#x60; (sub-basket for one merchant of a marketplace) - &#x60;\&quot;stakeholder_payment\&quot;&#x60; (neutral to the total) - &#x60;\&quot;subscription\&quot;&#x60; (s. [integration guide](https://developer.secuconnect.com/integration/Subscriptions.html))
    * @return itemType
   **/
   public String getItemType() {

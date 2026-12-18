@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * GooglepayPaymentConfig
+ * Parameters for Google Pay™  We will provide you with the required values during the onboarding process. You can also manage this on your website without calling this endpoint.
  */
 public class GooglepayPaymentConfig {
   @SerializedName("api_version")
@@ -42,7 +42,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get apiVersion
+   * Google Pay API version we expect (major version)
    * @return apiVersion
   **/
   public Integer getApiVersion() {
@@ -59,7 +59,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get apiVersionMinor
+   * Google Pay API version we expect (minor version)
    * @return apiVersionMinor
   **/
   public Integer getApiVersionMinor() {
@@ -76,7 +76,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get type
+   * Always &#x60;\&quot;CARD\&quot;&#x60;
    * @return type
   **/
   public String getType() {
@@ -101,7 +101,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get allowedAuthMethods
+   * Either only &#x60;\&quot;CRYPTOGRAM_3DS\&quot;&#x60;, or both &#x60;\&quot;PAN_ONLY\&quot;&#x60; and &#x60;\&quot;CRYPTOGRAM_3DS\&quot;&#x60;  If you cannot process the 3DS flow, you must not pass on &#x60;\&quot;PAN_ONLY\&quot;&#x60; to Google Pay™.
    * @return allowedAuthMethods
   **/
   public List<String> getAllowedAuthMethods() {
@@ -126,7 +126,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get allowedCardNetworks
+   * Supported card networks:  - &#x60;\&quot;MASTERCARD\&quot;&#x60; - &#x60;\&quot;VISA\&quot;&#x60;
    * @return allowedCardNetworks
   **/
   public List<String> getAllowedCardNetworks() {
@@ -143,7 +143,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get gateway
+   * Gateway idenifier:  - &#x60;\&quot;credorax\&quot;&#x60; - &#x60;\&quot;secupay\&quot;&#x60;
    * @return gateway
   **/
   public String getGateway() {
@@ -160,7 +160,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get gatewayMerchantId
+   * For new contracts with &#x60;\&quot;gateway\&quot;: \&quot;secupay\&quot;&#x60; the contract ID (GCR_...)
    * @return gatewayMerchantId
   **/
   public String getGatewayMerchantId() {
@@ -177,7 +177,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get merchantId
+   * For new contracts with &#x60;\&quot;gateway\&quot;: \&quot;secupay\&quot;&#x60; you must apply for your own merchant ID at [https://developers.google.com/pay/api/web/guides/test-and-deploy/request-prod-access]. The merchant ID to be passed to the Google Pay API.
    * @return merchantId
   **/
   public String getMerchantId() {
@@ -194,7 +194,7 @@ public class GooglepayPaymentConfig {
   }
 
    /**
-   * Get merchantName
+   * Merchant name from contract e. g. \&quot;Musterfirma GmbH\&quot;. Optional field in Google Pay API.
    * @return merchantName
   **/
   public String getMerchantName() {

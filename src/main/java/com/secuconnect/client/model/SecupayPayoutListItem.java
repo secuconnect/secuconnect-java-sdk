@@ -86,7 +86,7 @@ public class SecupayPayoutListItem {
   }
 
    /**
-   * General Merchant ID (&#x60;MRC_...&#x60;), General Store ID (&#x60;STO_...&#x60;) or user ID
+   * General Merchant ID (&#x60;MRC_...&#x60;) or General Store ID (&#x60;STO_...&#x60;)
    * @return recipient
   **/
   public String getRecipient() {

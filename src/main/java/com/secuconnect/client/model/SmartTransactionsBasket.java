@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * Basket items, several sub-baskets or subscription details
+ * Holds either regular line-items or sub-baskets or subscription details
  */
 public class SmartTransactionsBasket {
   @SerializedName("products")
@@ -30,7 +30,7 @@ public class SmartTransactionsBasket {
   }
 
    /**
-   * Products
+   * Either regular line-items or sub-baskets (for markeplaces) or subscription details. Regular line-items may also include coupons, shipping fees or stakeholder payments.
    * @return products
   **/
   public List<SmartTransactionsBasketProduct> getProducts() {
@@ -47,7 +47,7 @@ public class SmartTransactionsBasket {
   }
 
    /**
-   * Basket type
+   * Basket type (read-only)
    * @return type
   **/
   public String getType() {

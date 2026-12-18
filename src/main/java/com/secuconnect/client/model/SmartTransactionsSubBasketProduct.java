@@ -92,7 +92,7 @@ public class SmartTransactionsSubBasketProduct {
   }
 
    /**
-   * Item type:  - &#x60;\&quot;article\&quot;&#x60; - &#x60;\&quot;coupon\&quot;&#x60; - &#x60;\&quot;stakeholder_payment\&quot;&#x60; - &#x60;\&quot;shipping\&quot;&#x60;
+   * Item type:  - &#x60;\&quot;article\&quot;&#x60; - &#x60;\&quot;coupon\&quot;&#x60; (reduces the total by it&#x27;s amount; not for secucard) - &#x60;\&quot;shipping\&quot;&#x60; (adds to the total) - &#x60;\&quot;stakeholder_payment\&quot;&#x60; (neutral to the total; s. example requests for marketplace and platform)
    * @return itemType
   **/
   public String getItemType() {

@@ -170,7 +170,7 @@ public class SecupayTransactionProductDTO {
   }
 
    /**
-   * Basket items, several sub-baskets or subscription details
+   * Holds either regular line-items or sub-baskets or subscription details
    * @return basket
   **/
   public List<SecupayBasketItem> getBasket() {

@@ -278,11 +278,11 @@ public class PaymentCustomersApi {
      * Delete Payment Customer
      * Deletes the specified Payment Customer.
      * @param paymentCustomerId Payment Customer ID (required)
-     * @return List&lt;PaymentCustomersProductModel&gt;
+     * @return PaymentCustomersProductModel
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      */
-    public List<PaymentCustomersProductModel> paymentCustomersIdDelete(String paymentCustomerId) throws ApiException {
-        ApiResponse<List<PaymentCustomersProductModel>> resp = paymentCustomersIdDeleteWithHttpInfo(paymentCustomerId);
+    public PaymentCustomersProductModel paymentCustomersIdDelete(String paymentCustomerId) throws ApiException {
+        ApiResponse<PaymentCustomersProductModel> resp = paymentCustomersIdDeleteWithHttpInfo(paymentCustomerId);
         return resp.getData();
     }
 
@@ -290,12 +290,12 @@ public class PaymentCustomersApi {
      * Delete Payment Customer
      * Deletes the specified Payment Customer.
      * @param paymentCustomerId Payment Customer ID (required)
-     * @return ApiResponse&lt;List&lt;PaymentCustomersProductModel&gt;&gt;
+     * @return ApiResponse&lt;PaymentCustomersProductModel&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      */
-    public ApiResponse<List<PaymentCustomersProductModel>> paymentCustomersIdDeleteWithHttpInfo(String paymentCustomerId) throws ApiException {
+    public ApiResponse<PaymentCustomersProductModel> paymentCustomersIdDeleteWithHttpInfo(String paymentCustomerId) throws ApiException {
         Call call = paymentCustomersIdDeleteValidateBeforeCall(paymentCustomerId);
-        Type localVarReturnType = new TypeToken<List<PaymentCustomersProductModel>>(){}.getType();
+        Type localVarReturnType = new TypeToken<PaymentCustomersProductModel>(){}.getType();
         return apiClient.execute(call, localVarReturnType);
     }
 
@@ -307,9 +307,9 @@ public class PaymentCustomersApi {
      * @return The request call
      * @throws ApiException If fail to process the API call, e.g. serializing the request body object
      */
-    public Call paymentCustomersIdDeleteAsync(String paymentCustomerId, final ApiCallback<List<PaymentCustomersProductModel>> callback) throws ApiException {
+    public Call paymentCustomersIdDeleteAsync(String paymentCustomerId, final ApiCallback<PaymentCustomersProductModel> callback) throws ApiException {
         Call call = paymentCustomersIdDeleteValidateBeforeCall(paymentCustomerId);
-        Type localVarReturnType = new TypeToken<List<PaymentCustomersProductModel>>(){}.getType();
+        Type localVarReturnType = new TypeToken<PaymentCustomersProductModel>(){}.getType();
         apiClient.executeAsync(call, localVarReturnType, callback);
         return call;
     }
