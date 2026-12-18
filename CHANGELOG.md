@@ -19,6 +19,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Removed
 
 
+## [4.4.1] - 2026-12-18
+[4.4.1]:https://github.com/secuconnect/secuconnect-java-sdk/compare/4.3.0...4.4.1
+
+### Changed
+- `ApiClient`
+
+
 ## [4.4.0] - 2026-12-18
 [4.4.0]:https://github.com/secuconnect/secuconnect-java-sdk/compare/4.3.0...4.4.0
 
